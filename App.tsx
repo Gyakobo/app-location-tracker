@@ -1,13 +1,20 @@
-import { StatusBar } from 'expo-status-bar';
+// import { StatusBar } from 'expo-status-bar';
+
+// Basic imports
 import { StyleSheet, Text, View } from 'react-native';
+import { useEffect, useMemo, useState } from "react";
+import { View, Text, Pressable, ScrollView } from "react-native";
+import "./global.css"
+
+// Location imports
+import * as Location from "expo-Location";
+import { Coord } from "./lib/geo";
+import { MockGeoProvide } from "./lib/geoProvider";
+
+
 
 export default function App() {
   return (
-
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
   );
 }
 
